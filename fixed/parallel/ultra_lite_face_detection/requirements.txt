@@ -1,0 +1,7 @@
+pillow==10.4.0
+requests==2.32.3
+qdrant-client==1.12.1
+grpcio
+grpcio-tools
+tritonclient==2.57.0
+tqdm
